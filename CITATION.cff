@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use this code, please cite it as below.
+title: "Run-level validation and permutation testing of impedance calibrations: code"
+type: software
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: Nguyen Diep
+    given-names: Quoc Tuan
